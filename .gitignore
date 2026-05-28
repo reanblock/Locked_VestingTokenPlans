@@ -109,6 +109,11 @@ artifacts/
 # Cache folder
 cache/
 
+# Foundry
+out/
+lib/
+broadcast/
+
 # Coverage file
 coverage.json
 
