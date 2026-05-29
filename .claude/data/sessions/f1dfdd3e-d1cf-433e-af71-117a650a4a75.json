@@ -1,0 +1,6 @@
+{
+  "session_id": "f1dfdd3e-d1cf-433e-af71-117a650a4a75",
+  "prompts": [
+    "I added an extra commit here to add foundry support on top of hardhat. Can you also install the necessary libraries to run Forge test and just add a simple test to this repo as well? Just a very basic truthy test. Thanks."
+  ]
+}
